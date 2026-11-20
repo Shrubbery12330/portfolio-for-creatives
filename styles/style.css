@@ -445,8 +445,19 @@ svg {
 /* Heading Styles (h1 - h6) */
 
 h1 {
-  font-size: 2.2rem;
-  font-family: var(--font-family-heading);
+  font-size: 1rem;
+  font-family: var(.ubuntu-bold {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+  }
+  
+  .ubuntu-bold-italic {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+  }
+  );
   line-height: 1.2;
   margin-bottom: 1rem;
   color: var(--h1-color);
@@ -454,7 +465,12 @@ h1 {
 
 h2 {
   font-size: 2rem;
-  font-family: var(--font-family-heading);
+  font-family: var(.ubuntu-medium {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+  }
+  );
   line-height: 1.2;
   margin-bottom: 1rem;
   color: var(--h2-color);
@@ -1207,6 +1223,7 @@ a.nav-link-primary:hover {
   margin-bottom: 0.25rem;
 }
 
+
 /*
 
 ██████  ██       ██████   ██████      ██ ██████  ███████ ███████ ██    ██ ███    ███ ███████ 
@@ -1638,6 +1655,8 @@ to keep your styles reusable and consistent.
     grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
   }
 }
+
+
 
 /*
 

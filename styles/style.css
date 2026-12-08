@@ -734,6 +734,9 @@ a.nav-link-primary:hover {
   justify-content: center;
   padding: var(--padding-small);
   text-align: center; /* Keeps text centered */
+  background: url(../assets/slide-background.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
 }
 
 .hero-icon {

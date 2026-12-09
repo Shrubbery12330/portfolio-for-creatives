@@ -211,8 +211,7 @@
 html {
   box-sizing: border-box; /* Makes sure padding and borders don't add extra width to elements */
   scroll-behavior: smooth; /* Adds smooth scrolling between sections */
-  cursor:
-    url("../assets/temp/up-cursor.png"), auto !important; /* Custom cursor (change the URL below to use your own) */
+  cursor: url("../assets/temp/up-cursor.png"), auto !important; /* Custom cursor (change the URL below to use your own) */
 
   /* TODO: Replace the URL above to add a custom cursor. 
      If you want to use the default browser cursor, just delete this line. */
@@ -699,7 +698,7 @@ a.nav-link-primary:hover {
   min-height: 80vh; /* Takes up most of the screen height */
   display: flex;
   flex-direction: column;
-  background: url(../assets/branding-images/hero-swoosh.svg);
+  background: url(../assets/branding-images/hero-swoosh-better.svg);
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -904,9 +903,7 @@ a.nav-link-primary:hover {
   background-color: var(
     --color-overlay-primary
   ); /* Background color of the overlay */
-  transition:
-    opacity var(--duration-normal),
-    visibility var(--duration-normal);
+  transition: opacity var(--duration-normal), visibility var(--duration-normal);
 }
 
 /* Hover effect on work page grid items */
